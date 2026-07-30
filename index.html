@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colour Generator</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-slate-100 flex items-center justify-center min-h-screen">
+    <main class="bg-white shadow-lg rounded-xl p-8 w-[350px] text-center">
+      <h1 class="text-3xl font-bold mb-6">Colour Generator</h1>
+
+      <!-- Colour Box -->
+      <div
+        id="color-box"
+        class="w-full h-48 rounded-lg border-2 border-gray-300 bg-gray-200 mb-6"
+      ></div>
+
+      <!-- HEX Code -->
+      <p id="color-code" class="text-xl font-semibold mb-6">#FFFFFF</p>
+
+      <!-- Generate Button -->
+      <button
+        id="generate-btn"
+        class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg w-full transition"
+      >
+        Generate Colour
+      </button>
+
+      <!-- Bonus -->
+      <button
+        id="copy-btn"
+        class="mt-4 bg-gray-800 hover:bg-gray-900 text-white px-6 py-3 rounded-lg w-full transition"
+      >
+        Copy HEX Code
+      </button>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
